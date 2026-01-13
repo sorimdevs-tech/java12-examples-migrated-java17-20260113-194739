@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -47,15 +47,15 @@ public class CompactNumberFormatParseGrouping {
     public static void main(String[] args) throws ParseException {
         NumberFormat nf = NumberFormat.getCompactNumberInstance(
                 Locale.US, NumberFormat.Style.SHORT);
-        System.out.println("Without Grouping:");
-        System.out.println(nf.parse("1,000K"));
-        System.out.println(nf.parse("1,000M"));
-        System.out.println(nf.parse("1,000B"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Without Grouping:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1,000K"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1,000M"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1,000B"));
         
         nf.setGroupingUsed(true);
-        System.out.println("\nWith Grouping:");
-        System.out.println(nf.parse("1,000K"));
-        System.out.println(nf.parse("1,000M"));
-        System.out.println(nf.parse("1,000B"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nWith Grouping:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1,000K"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1,000M"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1,000B"));
     }
 }

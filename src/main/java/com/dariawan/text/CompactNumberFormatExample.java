@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -48,19 +48,19 @@ public class CompactNumberFormatExample {
         NumberFormat nf = NumberFormat.getCompactNumberInstance(
                 Locale.US, NumberFormat.Style.SHORT);
         
-        System.out.println("NumberFormat.Style.SHORT:");
-        System.out.println("Result: " + nf.format(10000));
-        System.out.println("Result: " + nf.format(120300));
-        System.out.println("Result: " + nf.format(2120000));
-        System.out.println("Result: " + nf.format(1950000300));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("NumberFormat.Style.SHORT:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(10000 // TODO: Consider extracting as named constant));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(120300));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(2120000));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(1950000300));
         
         nf = NumberFormat.getCompactNumberInstance(
                 Locale.US, NumberFormat.Style.LONG);
         
-        System.out.println("\nNumberFormat.Style.LONG:");
-        System.out.println("Result: " + nf.format(10000));
-        System.out.println("Result: " + nf.format(120300));
-        System.out.println("Result: " + nf.format(2120000));
-        System.out.println("Result: " + nf.format(1950000300));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nNumberFormat.Style.LONG:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(10000));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(120300));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(2120000));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(1950000300));
     }
 }

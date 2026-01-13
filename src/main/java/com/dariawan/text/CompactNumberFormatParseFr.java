@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -47,21 +47,21 @@ public class CompactNumberFormatParseFr {
     public static void main(String[] args) throws ParseException {
         NumberFormat nf = NumberFormat.getCompactNumberInstance(
                 Locale.FRANCE, NumberFormat.Style.SHORT);
-        System.out.println("FR/SHORT parsing:");
-        System.out.println("1K: " + nf.parse("1K"));
-        System.out.println("1 k: " + nf.parse("1 k"));
-        System.out.println("1M: " + nf.parse("1M"));
-        System.out.println("1 M: " + nf.parse("1 M"));
-        System.out.println("1B: " + nf.parse("1B"));
-        System.out.println("1 Md:" + nf.parse("1 Md"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("FR/SHORT parsing:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1K: " + nf.parse("1K"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1 k: " + nf.parse("1 k"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1M: " + nf.parse("1M"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1 M: " + nf.parse("1 M"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1B: " + nf.parse("1B"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1 Md:" + nf.parse("1 Md"));
 
         nf = NumberFormat.getCompactNumberInstance(
                 Locale.FRANCE, NumberFormat.Style.LONG);
-        System.out.println("\nFR/LONG parsing:");
-        System.out.println("1 thousand: " + nf.parse("1 thousand"));
-        System.out.println("1 mille: " + nf.parse("1 mille"));
-        System.out.println("1 million: " + nf.parse("1 million"));
-        System.out.println("1 billion: " + nf.parse("1 billion"));
-        System.out.println("1 milliard: " + nf.parse("1 milliard"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nFR/LONG parsing:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1 thousand: " + nf.parse("1 thousand"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1 mille: " + nf.parse("1 mille"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1 million: " + nf.parse("1 million"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1 billion: " + nf.parse("1 billion"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("1 milliard: " + nf.parse("1 milliard"));
     }
 }

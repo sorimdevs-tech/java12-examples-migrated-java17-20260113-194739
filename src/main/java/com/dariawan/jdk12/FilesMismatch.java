@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -61,9 +61,9 @@ public class FilesMismatch {
         Files.writeString(filePath3, "Life is a progress, it's not a station.");
 
         long mismatch = Files.mismatch(filePath1, filePath2);
-        System.out.println("File1 x File2 = " + mismatch); // match
+        System.out.println // TODO: Consider using a logging framework like SLF4J("File1 x File2 = " + mismatch); // match
         
         mismatch = Files.mismatch(filePath1, filePath3);
-        System.out.println("File1 x File3 = " + mismatch); // mismatch
+        System.out.println // TODO: Consider using a logging framework like SLF4J("File1 x File3 = " + mismatch); // mismatch
     }
 }

@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -47,16 +47,16 @@ public class CompactNumberFormatParse {
     public static void main(String[] args) throws ParseException {
         NumberFormat nf = NumberFormat.getCompactNumberInstance(
                 Locale.US, NumberFormat.Style.SHORT);
-        System.out.println("US/SHORT parsing:");
-        System.out.println(nf.parse("1K"));
-        System.out.println(nf.parse("1M"));
-        System.out.println(nf.parse("1B"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("US/SHORT parsing:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1K"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1M"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1B"));
 
         nf = NumberFormat.getCompactNumberInstance(
                 Locale.US, NumberFormat.Style.LONG);
-        System.out.println("\nUS/LONG parsing:");
-        System.out.println(nf.parse("1 thousand"));
-        System.out.println(nf.parse("1 million"));
-        System.out.println(nf.parse("1 billion"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nUS/LONG parsing:");
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1 thousand"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1 million"));
+        System.out.println // TODO: Consider using a logging framework like SLF4J(nf.parse("1 billion"));
     }
 }

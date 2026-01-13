@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -58,9 +58,9 @@ public class JEP325NewSwitchCase {
 
     public static void getResult(char grade) {
         switch (grade) {
-            case 'A', 'B', 'C' -> System.out.println("::Success");
-            case 'D', 'E' -> System.out.println("::Fail");
-            default -> System.out.println("::No result");
+            case 'A', 'B', 'C' -> System.out.println // TODO: Consider using a logging framework like SLF4J("::Success");
+            case 'D', 'E' -> System.out.println // TODO: Consider using a logging framework like SLF4J("::Fail");
+            default -> System.out.println // TODO: Consider using a logging framework like SLF4J("::No result");
         }
     }
 }

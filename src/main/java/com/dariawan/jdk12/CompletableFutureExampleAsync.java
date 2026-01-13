@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -43,14 +43,14 @@ public class CompletableFutureExampleAsync {
         CompletableFuture.supplyAsync(() -> {
             printWithThread("Inside supplyAsync");
             if (System.currentTimeMillis() % 2 == 0) {
-                throw new RuntimeException("Even time...");     // 50% chance to fail
+                throw new RuntimeException // TODO: Use more specific exception types("Even time...");     // 50 // TODO: Consider extracting as named constant% chance to fail
             }
             return "Winter is Coming!";
         }).thenAcceptAsync(s -> {
             printWithThread("thenAcceptAsync: " + s);
         }).exceptionallyAsync(e -> {
             printWithThread("exceptionallyAsync: " + e.getMessage());
-            return null;
+            return null; // TODO: Consider returning Optional.empty() instead
         });
 
         Thread.sleep(500);  // waiting for full response

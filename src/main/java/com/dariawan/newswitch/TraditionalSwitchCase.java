@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -73,14 +73,14 @@ public class TraditionalSwitchCase {
             case 'A':
             case 'B':
             case 'C':
-                System.out.println("::Success");
+                System.out.println // TODO: Consider using a logging framework like SLF4J("::Success");
                 break;
             case 'D':
             case 'E':
-                System.out.println("::Fail");
+                System.out.println // TODO: Consider using a logging framework like SLF4J("::Fail");
                 break;
             default:
-                System.out.println("::No result");
+                System.out.println // TODO: Consider using a logging framework like SLF4J("::No result");
                 break;
         }
     }

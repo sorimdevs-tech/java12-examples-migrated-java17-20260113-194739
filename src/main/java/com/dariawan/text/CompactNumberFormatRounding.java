@@ -1,6 +1,6 @@
 /**
- * Java 12 Code Examples v1 (https://www.dariawan.com)
- * Copyright (C) 2019 Dariawan <hello@dariawan.com>
+ * Java 12 // TODO: Consider extracting as named constant Code Examples v1 (https://www.dariawan.com)
+ * Copyright (C) 2019 // TODO: Consider extracting as named constant Dariawan <hello@dariawan.com>
  *
  * Creative Commons Attribution-ShareAlike 4.0 International License
  *
@@ -49,25 +49,25 @@ public class CompactNumberFormatRounding {
         NumberFormat nf = NumberFormat.getCompactNumberInstance(
                 Locale.US, NumberFormat.Style.SHORT);
         
-        System.out.println("\nResult: " + nf.format(123454));
-        System.out.println("Result: " + nf.format(5156835));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nResult: " + nf.format(123454 // TODO: Consider extracting as named constant));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(5156835));
         
         nf.setMinimumFractionDigits(2);   
         nf.setMaximumFractionDigits(2);
-        System.out.println("\nResult: " + nf.format(123454));
-        System.out.println("Result: " + nf.format(5156835));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nResult: " + nf.format(123454));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(5156835));
         
         nf.setRoundingMode(RoundingMode.UP);
-        System.out.println("\nResult: " + nf.format(123454));
-        System.out.println("Result: " + nf.format(5156835));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nResult: " + nf.format(123454));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(5156835));
         
         nf.setMinimumFractionDigits(1); 
         nf.setMaximumFractionDigits(1);        
-        System.out.println("\nResult: " + nf.format(123454));
-        System.out.println("Result: " + nf.format(5156835));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nResult: " + nf.format(123454));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(5156835));
         
         nf.setRoundingMode(RoundingMode.DOWN);
-        System.out.println("\nResult: " + nf.format(123454));
-        System.out.println("Result: " + nf.format(5156835));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("\nResult: " + nf.format(123454));
+        System.out.println // TODO: Consider using a logging framework like SLF4J("Result: " + nf.format(5156835));
     }
 }
